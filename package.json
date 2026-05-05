@@ -1,0 +1,11 @@
+{
+  "name": "brief-happens-v8-1-mvp",
+  "version": "8.1.0",
+  "description": "Brief Happens v8.1 MVP with restored smart Bo(t)b agents, multi-project workspaces, evidence linking and customizable dashboards.",
+  "type": "module",
+  "scripts": {
+    "check": "node --check public/assets/app.js",
+    "serve": "node server.js"
+  },
+  "dependencies": {}
+}
